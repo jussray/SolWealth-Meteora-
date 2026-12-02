@@ -1,0 +1,11 @@
+{
+  "application": "SolWealth-Meteora-",
+  "repository": "jussray/SolWealth-Meteora-",
+  "commitSHA": "52d89a80b295982f667433a08fb4425ab9c94876",
+  "criterion": "Ecosystem onboarding inventory: repository inventoried at an exact head with root structure and component presence read from the portfolio audit matrix; staged export set generated from the house skill sources.",
+  "observedAt": "2026-12-02T11:36:24Z",
+  "evidenceHash": "adce2532c8b186f35f02b7e88dd7b472d457163599d7bb7b6bffc34fdc7a3f23",
+  "evidenceSource": "Portfolio audit lane matrix (lanes/remaining2.json) \u2014 GitHub connector readbacks at the named head; exact payload preserved in coverage/matrix-snapshot.json",
+  "status": "VERIFIED",
+  "authorizationGranted": false
+}
