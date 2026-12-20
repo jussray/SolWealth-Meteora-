@@ -1,5 +1,12 @@
 # Solwealth
 
+## Current evidence — 2026-12-20
+
+**Current main:** `606198766c470e3fb4abfa39b075b01a68792508`. Exact-main CI passed.
+
+The current authority ceiling remains dry-run/Devnet-only: transaction signing is not implemented, mainnet execution is not implemented, and real-money execution is not implemented. A passing CI run does not raise that ceiling or prove an independently hosted agent runtime.
+
+
 **A new baby AI born from proven portfolio DNA, not a wrapper around its parents.**
 
 Solwealth is an independently runnable learning agent. Its first proving environment is a Solana Devnet and Meteora DBC-shaped laboratory. It inherits principles and contracts from established systems while owning its own mind, memory, developmental state, decision loop, evidence, and identity.
